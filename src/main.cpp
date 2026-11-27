@@ -1,6 +1,6 @@
 #include <raylib.h>
 #include <raymath.h>
-#include "Grid.h"
+#include "Grid.hpp"
 
 const int window_h = 600 ;
 const int window_w = 800 ;
@@ -12,6 +12,7 @@ int main(){
     SetTargetFPS(60);
 
     Grid Grid(16,12,50);
+
 
     Vector2 Mouse_position;
 

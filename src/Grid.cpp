@@ -1,4 +1,4 @@
-#include "Grid.h"
+#include "Grid.hpp"
 #include <raylib.h>
 
 Grid::Grid(int w ,int h , int t){
@@ -6,6 +6,7 @@ Grid::Grid(int w ,int h , int t){
     this->Grid_height = h;
     this->Grid_width = w ;
     this->Line_thickness = t;
+    this->Grid_occupied.resize(w, std::vector<int>(h, 0));
 
 }
 
@@ -23,3 +24,6 @@ void Grid::Draw(){
     }
 
 }
+
+
+
